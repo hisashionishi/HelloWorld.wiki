@@ -8,6 +8,19 @@ Hello worldスクリプト
 
 Hello worldを出力するスクリプト。
 
+<table>
+  <tr>
+    <td>りんご</td>
+    <td>甘酸っぱい</td>
+    <td>おおむね赤</td>
+  </tr>
+  <tr>
+    <td>なつみかん</td>
+    <td>かなり酸っぱいと思う</td>
+    <td>たいてい黄色</td>
+  </tr>
+</table>
+
 =head1 METHODS
 
 =head2 say

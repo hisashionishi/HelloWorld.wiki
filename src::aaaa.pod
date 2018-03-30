@@ -8,6 +8,7 @@ Hello worldスクリプト
 
 Hello worldを出力するスクリプト。
 
+=begin html
 <table>
   <tr>
     <td>りんご</td>
@@ -20,6 +21,7 @@ Hello worldを出力するスクリプト。
     <td>たいてい黄色</td>
   </tr>
 </table>
+=end html
 
 =head1 METHODS
 
